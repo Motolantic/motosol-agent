@@ -24,12 +24,8 @@ To learn more about eve, explore these resources:
 - [Build an Agent tutorial](https://eve.dev/docs/tutorial/first-agent) — build and deploy an agent step by step.
 - [eve on GitHub](https://github.com/vercel/eve) — view the source and contribute.
 
-## Deploy on Vercel
+## Self-hosting
 
-Deploy your agent to [Vercel](https://vercel.com) from the project root:
+Set `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_AI_API_TOKEN` for Cloudflare Workers AI, then run `eve build`, `next build`, and `next start` with Node.js 24. The build requires a running Docker daemon to configure the sandbox; the runtime must also be able to access Docker. Persist `.eve/.workflow-data` and use a single agent process with the default workflow backend. See the [eve self-hosting guide](https://eve.dev/docs/guides/deployment/self-hosting) for sandbox and proxy configuration.
 
-```bash
-eve deploy
-```
-
-`eve deploy` links a Vercel project if needed and deploys the agent to production. See the [eve deployment documentation](https://eve.dev/docs/guides/deployment/vercel) for authentication, environment variables, and deployment options.
+The chat is public: visitors can consume Workers AI resources and anyone with a session URL can access that session. Add rate limits and avoid using it for sensitive conversations. Cloudflare account management is disabled.
