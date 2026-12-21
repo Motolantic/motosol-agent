@@ -26,6 +26,6 @@ To learn more about eve, explore these resources:
 
 ## Self-hosting
 
-Set `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_AI_API_TOKEN` for Cloudflare Workers AI, then run `eve build`, `next build`, and `next start` with Node.js 24. The build requires a running Docker daemon to configure the sandbox; the runtime must also be able to access Docker. Persist `.eve/.workflow-data` and use a single agent process with the default workflow backend. See the [eve self-hosting guide](https://eve.dev/docs/guides/deployment/self-hosting) for sandbox and proxy configuration.
+Set `HF_TOKEN` to a Hugging Face fine-grained access token with Inference Providers permission, then run `eve build`, `next build`, and `next start` with Node.js 24. The build requires a running Docker daemon to configure the sandbox; the runtime must also be able to access Docker. Persist `.eve/.workflow-data` and use a single agent process with the default workflow backend. See the [eve self-hosting guide](https://eve.dev/docs/guides/deployment/self-hosting) for sandbox and proxy configuration.
 
 The chat is public: visitors can consume Workers AI resources and anyone with a session URL can access that session. Add rate limits and avoid using it for sensitive conversations. Cloudflare account management is disabled.
